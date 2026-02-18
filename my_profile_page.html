@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>My Profile | Neo-Brutalism Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2df0d",
+                        "background-light": "#ffffff",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "lg": "2px",
+                        "xl": "4px",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'neo': '4px 4px 0px 0px #000000',
+                        'neo-lg': '8px 8px 0px 0px #000000',
+                        'neo-xl': '12px 12px 0px 0px #000000',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #ffffff;
+            background-image: radial-gradient(#e5e5e5 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .neo-border {
+            border: 4px solid #000000;
+        }
+        .neo-border-thin {
+            border: 2px solid #000000;
+        }
+        .neo-button-hover:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px 0px #000000;
+        }
+        .neo-button-active:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px 0px #000000;
+        }
+    </style>
+</head>
+<body class="text-black antialiased">
+    <!-- Top Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white neo-border-thin border-t-0 border-l-0 border-r-0 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="bg-primary neo-border-thin p-1 flex items-center justify-center">
+                <span class="material-symbols-outlined font-bold">bolt</span>
+            </div>
+            <span class="font-extrabold text-xl tracking-tighter">MY PROFILE.</span>
+        </div>
+        <div class="hidden md:flex gap-8 font-bold uppercase text-sm tracking-widest">
+            <a class="hover:underline decoration-4 underline-offset-4 decoration-primary" href="#">Home</a>
+            <a class="hover:underline decoration-4 underline-offset-4 decoration-primary" href="#">Projects</a>
+            <a class="hover:underline decoration-4 underline-offset-4 decoration-primary" href="#">Skills</a>
+            <a class="hover:underline decoration-4 underline-offset-4 decoration-primary" href="#">Contact</a>
+        </div>
+        <button class="bg-primary neo-border-thin px-6 py-2 font-black uppercase text-sm shadow-neo neo-button-hover neo-button-active transition-all">
+            Let's Talk
+        </button>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 space-y-16">
+        <!-- Hero Section -->
+        <section class="relative">
+            <div class="bg-primary neo-border p-8 md:p-16 shadow-neo-lg flex flex-col items-start gap-6">
+                <div class="inline-block bg-black text-white px-4 py-1 font-bold text-sm mb-2 uppercase tracking-widest">
+                    Available for projects
+                </div>
+                <h1 class="text-5xl md:text-8xl font-black leading-none tracking-tighter uppercase break-words">
+                    MY<br/>PROFILE
+                </h1>
+                <div class="max-w-2xl">
+                    <p class="text-xl md:text-2xl font-bold leading-tight border-l-8 border-black pl-6">
+                        Professional Portfolio | Expert in [Your Field]
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-4 mt-4">
+                    <button class="bg-white neo-border px-8 py-4 text-xl font-black uppercase shadow-neo neo-button-hover neo-button-active transition-all">
+                        View Portfolio
+                    </button>
+                    <button class="bg-black text-white neo-border border-black px-8 py-4 text-xl font-black uppercase shadow-neo neo-button-hover neo-button-active transition-all">
+                        Hire Me
+                    </button>
+                </div>
+            </div>
+            <div class="hidden lg:block absolute -top-8 -right-8 w-32 h-32 bg-white neo-border-thin rotate-12 -z-10 shadow-neo"></div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-0 neo-border bg-black shadow-neo">
+            <div class="bg-white p-8 flex flex-col items-center justify-center border-b-4 md:border-b-0 md:border-r-4 border-black text-center">
+                <span class="text-5xl font-black mb-2 tracking-tighter">5+</span>
+                <span class="text-sm font-bold uppercase tracking-widest text-neutral-600">Years Experience</span>
+            </div>
+            <div class="bg-primary p-8 flex flex-col items-center justify-center border-b-4 md:border-b-0 md:border-r-4 border-black text-center">
+                <span class="text-5xl font-black mb-2 tracking-tighter">50+</span>
+                <span class="text-sm font-bold uppercase tracking-widest text-black">Completed Projects</span>
+            </div>
+            <div class="bg-white p-8 flex flex-col items-center justify-center text-center">
+                <span class="text-5xl font-black mb-2 tracking-tighter">100%</span>
+                <span class="text-sm font-bold uppercase tracking-widest text-neutral-600">Client Satisfaction</span>
+            </div>
+        </section>
+
+        <!-- Core Expertise Grid -->
+        <section class="space-y-8">
+            <h2 class="text-4xl font-black uppercase tracking-tighter flex items-center gap-4">
+                Core Expertise 
+                <div class="h-1 flex-grow bg-black"></div>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Expertise 1 -->
+                <div class="bg-white neo-border p-8 shadow-neo flex flex-col gap-6">
+                    <div class="size-16 bg-primary neo-border flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl font-bold">trending_up</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-black uppercase mb-4">Your Expertise 1</h3>
+                        <p class="font-bold text-lg text-neutral-700 leading-snug">
+                            Specializing in [describe your expertise]. I deliver high-quality results that drive business growth and exceed client expectations.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill 1</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill 2</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill 3</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill 4</span>
+                    </div>
+                </div>
+                <!-- Expertise 2 -->
+                <div class="bg-white neo-border p-8 shadow-neo flex flex-col gap-6">
+                    <div class="size-16 bg-black text-white neo-border flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl font-bold">terminal</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-black uppercase mb-4">Your Expertise 2</h3>
+                        <p class="font-bold text-lg text-neutral-700 leading-snug">
+                            [Describe your second expertise]. With a strong foundation in [related field], I create innovative solutions tailored to each client's needs.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill A</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill B</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill C</span>
+                        <span class="bg-neutral-100 neo-border-thin px-3 py-1 text-xs font-bold uppercase">Skill D</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Showcase (Bento Style) -->
+        <section class="space-y-8">
+            <h2 class="text-4xl font-black uppercase tracking-tighter flex items-center gap-4">
+                Selected Works
+                <div class="h-1 flex-grow bg-black"></div>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <div class="md:col-span-8 bg-white neo-border p-4 shadow-neo group cursor-pointer">
+                    <div class="aspect-video bg-neutral-200 neo-border-thin mb-4 overflow-hidden">
+                        <img alt="Project 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=1200&h=675&fit=crop"/>
+                    </div>
+                    <div class="flex justify-between items-end">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-primary bg-black px-2 py-1">Case Study</span>
+                            <h4 class="text-2xl font-black mt-2">Project Title 1</h4>
+                        </div>
+                        <span class="material-symbols-outlined font-black text-3xl">arrow_outward</span>
+                    </div>
+                </div>
+                <div class="md:col-span-4 bg-primary neo-border p-6 shadow-neo flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-3xl font-black uppercase leading-none mb-4">Client Success</h4>
+                        <p class="font-bold text-sm">Delivered exceptional results that helped client achieve their business goals and grow their revenue.</p>
+                    </div>
+                    <div class="mt-8 size-24 bg-white neo-border flex items-center justify-center self-end -rotate-12 shadow-neo">
+                        <span class="material-symbols-outlined text-5xl font-black">favorite</span>
+                    </div>
+                </div>
+                <div class="md:col-span-4 bg-black text-white neo-border p-6 shadow-neo">
+                    <div class="flex flex-col h-full justify-between">
+                        <span class="material-symbols-outlined text-4xl text-primary">code</span>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase mb-2">Project Title 2</h4>
+                            <p class="text-sm font-medium opacity-80">A modern solution built with cutting-edge technologies to solve complex business challenges.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-8 bg-white neo-border p-4 shadow-neo group cursor-pointer">
+                    <div class="aspect-[21/9] bg-neutral-200 neo-border-thin mb-4 overflow-hidden">
+                        <img alt="Project 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=675&fit=crop"/>
+                    </div>
+                    <div class="flex justify-between items-end">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-white bg-black px-2 py-1">Featured Project</span>
+                            <h4 class="text-2xl font-black mt-2">Project Title 3</h4>
+                        </div>
+                        <span class="material-symbols-outlined font-black text-3xl">arrow_outward</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="bg-white neo-border p-12 md:p-24 shadow-neo-xl text-center flex flex-col items-center gap-8 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-4 bg-primary"></div>
+            <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter max-w-4xl">
+                Ready to take your business to the <span class="bg-primary px-4">next level?</span>
+            </h2>
+            <p class="text-xl font-bold max-w-xl">
+                Whether you need [describe your services] or [another service], I'm here to build it for you.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 mt-4">
+                <button class="bg-primary neo-border px-12 py-6 text-2xl font-black uppercase shadow-neo-lg neo-button-hover neo-button-active transition-all">
+                    Start Collaboration
+                </button>
+            </div>
+            <!-- Background Icons -->
+            <span class="material-symbols-outlined absolute -bottom-10 -left-10 text-[200px] opacity-5 -rotate-12">rocket_launch</span>
+            <span class="material-symbols-outlined absolute -top-10 -right-10 text-[200px] opacity-5 rotate-12">ads_click</span>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-20 bg-black text-white p-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="md:col-span-2 space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="bg-primary neo-border-thin border-white p-1 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-black font-bold">bolt</span>
+                    </div>
+                    <span class="font-extrabold text-2xl tracking-tighter">MY PROFILE.</span>
+                </div>
+                <p class="font-medium opacity-70 max-w-sm">
+                    Professional [your field] based in [your location], working globally to deliver exceptional results for clients.
+                </p>
+                <div class="flex gap-4">
+                    <a class="size-12 bg-white text-black neo-border-thin flex items-center justify-center hover:bg-primary transition-colors" href="#">
+                        <span class="material-symbols-outlined">alternate_email</span>
+                    </a>
+                    <a class="size-12 bg-white text-black neo-border-thin flex items-center justify-center hover:bg-primary transition-colors" href="#">
+                        <span class="material-symbols-outlined">share</span>
+                    </a>
+                    <a class="size-12 bg-white text-black neo-border-thin flex items-center justify-center hover:bg-primary transition-colors" href="#">
+                        <span class="material-symbols-outlined">hub</span>
+                    </a>
